@@ -17,7 +17,7 @@ const todos = reactive([
 const todoCompleted = (selectedNo) => {
   todos.forEach((todo) => {
     if (todo.no == selectedNo) {
-      todo.compelete = !todo.compelete;
+      todo.compelete != todo.compelete;
     }
   });
 };
